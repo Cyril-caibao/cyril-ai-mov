@@ -1,0 +1,7 @@
+*.gguf
+models/
+*.zip
+*.mp4
+*.webm
+.DS_Store
+node_modules/
